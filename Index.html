@@ -23,11 +23,13 @@
         box-sizing: border-box;
         padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
       }
+
       * {
         box-sizing: inherit;
         margin: 0;
         padding: 0;
       }
+
       body {
         background: linear-gradient(var(--noche), #17234d 30%, #10362f 60%, #4a1025 85%, #200a18);
         color: var(--nieve);
@@ -35,6 +37,7 @@
         text-align: center;
         overflow-x: hidden;
       }
+
       canvas {
         position: fixed;
         inset: 0;
@@ -43,6 +46,7 @@
         pointer-events: none;
         z-index: 5;
       }
+
       section {
         min-height: 80vh;
         display: flex;
@@ -52,51 +56,62 @@
         gap: 1.2rem;
         padding: 2rem 1rem;
       }
+
       .r {
         opacity: 0;
         transform: translateY(40px);
         transition: 1.2s;
       }
+
       .r.v {
         opacity: 1;
         transform: none;
       }
+
       h1,
       h2 {
         font-family: 'Dancing Script', cursive;
         color: var(--oro);
         text-shadow: 0 0 18px #f4c65d88;
       }
+
       h1 {
         font-size: clamp(2.6rem, 10vw, 5.5rem);
         animation: br 3s infinite alternate;
       }
+
       h2 {
         font-size: 2.4rem;
       }
+
       svg {
         max-width: 100%;
         height: auto;
         overflow: visible;
       }
+
       button {
         cursor: pointer;
         font: inherit;
       }
+
       button:focus-visible {
         outline: 3px solid #fff;
         outline-offset: 4px;
       }
+
       #star {
         width: min(75vw, 320px);
         animation: cae 3s cubic-bezier(0.2, 0.7, 0.3, 1.1) both;
         filter: drop-shadow(0 0 22px #ffd54a);
       }
+
       #dic {
         font-size: 1.8rem;
         letter-spacing: 0.35em;
         animation: ap 2s 2.4s both;
       }
+
       #play {
         width: 82px;
         height: 82px;
@@ -108,36 +123,44 @@
         box-shadow: 0 0 0 6px var(--pino);
         transition: 0.2s;
       }
+
       #play:active {
         transform: scale(0.88);
       }
+
       .eq {
         display: flex;
         gap: 4px;
         height: 20px;
         align-items: end;
       }
+
       .eq i {
         width: 5px;
         height: 4px;
         background: var(--oro);
       }
+
       .on i {
         animation: eq 0.6s infinite alternate;
       }
+
       .deco {
         font-size: 2rem;
         display: flex;
         gap: 1.6rem;
       }
+
       .deco span,
       .fl {
         display: inline-block;
         animation: fl 2s infinite alternate ease-in-out;
       }
+
       .deco span:nth-child(even) {
         animation-delay: -1s;
       }
+
       .bar {
         width: min(90vw, 480px);
         height: 20px;
@@ -145,18 +168,22 @@
         border-radius: 20px;
         overflow: hidden;
       }
+
       #fill {
         height: 100%;
         width: 0;
         background: repeating-linear-gradient(45deg, var(--rojo) 0 12px, #fff 12px 24px);
       }
+
       .scene {
         width: 100%;
         max-width: 900px;
       }
+
       .tw {
         animation: br 1.5s infinite alternate;
       }
+
       #env {
         position: relative;
         width: min(92vw, 420px);
@@ -168,6 +195,7 @@
         overflow: hidden;
         transition: 0.8s;
       }
+
       #env::before {
         content: '';
         position: absolute;
@@ -177,6 +205,7 @@
         transform-origin: top;
         transition: 0.8s;
       }
+
       #env span {
         position: absolute;
         left: 50%;
@@ -184,19 +213,23 @@
         translate: -50% -50%;
         font-size: 3rem;
       }
+
       #env small {
         position: absolute;
         bottom: 12px;
         left: 0;
         right: 0;
       }
+
       #env.open::before {
         transform: rotateX(180deg);
       }
+
       #env.open {
         opacity: 0;
         transform: translateY(30px);
       }
+
       #letter {
         display: none;
         width: min(94vw, 620px);
@@ -210,57 +243,68 @@
         line-height: 1.85;
         font-size: 1.08rem;
       }
+
       #letter p {
         margin-bottom: 1rem;
         opacity: 0;
         transform: translateY(8px);
         transition: 1.4s;
       }
+
       #letter p.v {
         opacity: 1;
         transform: none;
       }
+
       #letter::before,
       #letter::after {
         content: '🎄 ❄️ 🎁';
         display: block;
         text-align: center;
       }
+
       .hint {
         animation: fl 1s infinite alternate;
         opacity: 0.8;
       }
+
       @keyframes cae {
         from {
           transform: translateY(-100vh) rotate(-200deg);
         }
       }
+
       @keyframes ap {
         from {
           opacity: 0;
         }
       }
+
       @keyframes br {
         to {
           opacity: 0.65;
         }
       }
+
       @keyframes eq {
         to {
           height: 20px;
         }
       }
+
       @keyframes fl {
         to {
           transform: translateY(-9px) rotate(4deg);
         }
       }
+
       @media (prefers-reduced-motion: reduce) {
         * {
           animation: none !important;
           transition: none !important;
         }
       }
+
       body {
         font-family: 'Cormorant Garamond', Georgia, serif;
         font-size: 1.2rem;
@@ -268,12 +312,14 @@
           radial-gradient(circle at 50% 4%, #35488f, transparent 700px),
           linear-gradient(#08112c, #132452 25%, #0d3b30 55%, #5c0f25 82%, #21060f);
       }
+
       h1,
       h2 {
         font-family: 'Great Vibes', cursive;
         font-weight: 400;
         line-height: 1.25;
       }
+
       h1 {
         font-size: clamp(3.2rem, 12vw, 6.5rem);
         background: linear-gradient(100deg, #d9a23a 20%, #fff6cf 45%, #d9a23a 70%) 0/250% auto;
@@ -285,15 +331,18 @@
         animation: shine 4s linear infinite;
         padding: 0 0.3em;
       }
+
       h2 {
         font-size: 3rem;
       }
+
       .gir {
         display: flex;
         justify-content: center;
         gap: clamp(12px, 3vw, 28px);
         width: 100%;
       }
+
       .gir i {
         width: 11px;
         height: 16px;
@@ -303,13 +352,16 @@
         box-shadow: 0 0 14px 3px var(--l);
         animation: br 1.2s infinite alternate;
       }
+
       #star {
         filter: drop-shadow(0 0 18px #ffd54a) drop-shadow(0 0 60px #ffb30088);
       }
+
       #dic {
         font-weight: 700;
         color: #ffe7a8;
       }
+
       #play {
         border: 3px solid var(--oro);
         background: radial-gradient(circle at 35% 30%, #ef4a5f, #8f1023);
@@ -318,25 +370,30 @@
           0 0 0 9px #f4c65d,
           0 0 35px #f4c65d77;
       }
+
       .bar {
         height: 24px;
         padding: 3px;
         background: #0006;
         box-shadow: 0 0 20px #f4c65d55;
       }
+
       #fill {
         border-radius: 20px;
       }
+
       #town {
         border-block: 3px solid var(--oro);
         box-shadow: 0 0 50px #7c9cff55;
       }
+
       #env {
         box-shadow:
           0 20px 45px #0008,
           0 0 35px #f4c65d55;
         background: linear-gradient(145deg, #d32842, #8f1023);
       }
+
       #letter {
         font-size: 1.3rem;
         font-weight: 500;
@@ -347,12 +404,14 @@
           0 25px 60px #0009;
         margin: 12px;
       }
+
       #letter p:first-child,
       #letter p:last-child {
         font-family: 'Great Vibes', cursive;
         font-size: 2.1rem;
         color: #8f1023;
       }
+
       .cupones {
         display: flex;
         flex-wrap: wrap;
@@ -360,6 +419,7 @@
         gap: 1.4rem;
         width: 100%;
       }
+
       .cupon {
         position: relative;
         width: min(90vw, 340px);
@@ -375,24 +435,29 @@
           radial-gradient(circle at 100% 50%, #0000 17px, #000 18px) right/51% 100% no-repeat;
         transition: 0.3s;
       }
+
       .cupon:hover {
         transform: translateY(-5px) rotate(-1deg);
       }
+
       .cupon span {
         display: block;
         border: 2px dashed #8f1023;
         border-radius: 8px;
         padding: 1rem 0.5rem;
       }
+
       .cupon b {
         display: block;
         font:
           400 2.2rem/1.3 'Great Vibes',
           cursive;
       }
+
       .cupon[aria-pressed='true'] {
         background: #f6d5da;
       }
+
       .cupon[aria-pressed='true'] span::after {
         content: 'Canjeado 💖';
         display: block;
@@ -400,6 +465,7 @@
         rotate: -6deg;
         margin-top: 0.5rem;
       }
+
       @keyframes shine {
         to {
           background-position: -250% 0;
@@ -407,6 +473,7 @@
       }
     </style>
   </head>
+
   <body>
     <canvas id="c" aria-hidden="true"></canvas>
 
@@ -546,14 +613,14 @@
         <div class="cupones">
           <button class="cupon" aria-pressed="false">
             <span
-              >🎁 Cupón n.º 1<b>Vale por lo que tú quieras</b>Para Jade, sin fecha de
-              vencimiento</span
+              >🎁 Cupón n.º 1<b>Vale por lo que tú quieras</b>Para Jade, con fecha de vencimiento el
+              31 de Enero de 2027</span
             >
           </button>
           <button class="cupon" aria-pressed="false">
             <span
-              >💝 Cupón n.º 2<b>Vale por lo que tú quieras</b>Para Jade, sin fecha de
-              vencimiento</span
+              >💝 Cupón n.º 2<b>Vale por lo que tú quieras</b>Para Jade, con fecha de vencimiento el
+              28 de Febrero de 2027</span
             >
           </button>
         </div>
@@ -573,7 +640,6 @@
     </main>
 
     <script>
-      // Configuración: segundos de carga y archivo de música (ruta o data URI)
       const SEGUNDOS = 7,
         CANCION = 'Taylor Swift- Last Christmas.mp3';
       const $ = (id) => document.getElementById(id),
@@ -627,7 +693,6 @@
       );
       $('tree').innerHTML = s;
 
-      // Carga
       let t0;
       requestAnimationFrame(function paso(t) {
         t0 ??= t;
@@ -650,7 +715,6 @@
         { threshold: 0.15 },
       );
 
-      // Música: archivo propio, o "Jingle Bells" en caja musical
       let on = false,
         ac,
         timer,
@@ -710,7 +774,6 @@
         }, 800);
       };
 
-      // Guirnaldas y cupones
       document.querySelectorAll('#rest .r').forEach((sec, k) => {
         if (k)
           sec.insertAdjacentHTML(
@@ -731,14 +794,12 @@
               b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') != 'true')),
         );
 
-      // Muchos te quiero
       for (let k = 0; k < 36; k++)
         $('quiero').insertAdjacentHTML(
           'beforeend',
           `<span class="fl" style="font-size:${[1.6, 2.3, 3][k % 3]}rem;color:${['#ffd9df', '#f4c65d', '#fff', '#ff8fa3'][k % 4]};animation-delay:-${(k % 7) * 0.3}s">Te quiero mucho ${k % 5 ? '' : '❤️'}</span>`,
         );
 
-      // Nieve y destellos
       const cv = $('c'),
         x = cv.getContext('2d'),
         N = innerWidth < 600 ? 60 : 120;
